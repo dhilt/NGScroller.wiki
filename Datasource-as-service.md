@@ -1,3 +1,5 @@
+Here the datasource as service is demonstrated. The _get_ method provides a request to server for _count_ items from _index_ position. the result is unlimited, so we have an infinite data set.
+
 CoffeeScript code of datasource service
 
 	angular.module('application', ['ui.scroll', 'ui.scroll.jqlite'])
