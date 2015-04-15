@@ -14,15 +14,13 @@ Here the datasource is defined as service with infinite dataset emulation ([read
 
 Here we have a ui-scroll-viewport directive which provides the space where the items from the dataset are to be shown. 
 
-We may output our data as a list
+You may output your data as a list (try [li based scrollable lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/listScroller.html))
 
 	<ul ui-scroll-viewport class="viewport">
 	  <li ui-scroll="item in datasource">{{$index}}: {{item}}</li>
 	</ul>
 
-try [li based scrollable lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/listScroller.html)
-
-or as a table
+or you may output your data as a table try [td based scrollable lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/tableScroller.html)
 
     <table ui-scroll-viewport class="viewport">
       <tr ui-scroll="item in datasource">
@@ -31,9 +29,7 @@ or as a table
       </tr>
     </table>
 
-try [td based scrollable lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/tableScroller.html)
-
-Here the datasource is defined as service with finite dataset emulation ([read more](Datasource-as-service)).
+Here the datasources are defined as services with finite dataset emulation ([read more](Datasource-as-service)).
 
 ### Viewport directive, finite dataset
 
