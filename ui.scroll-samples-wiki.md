@@ -8,4 +8,4 @@ Pure ui-scroll directive, without ui-scroll-viewport. The entire window is scrol
 
 [Entire window scrollable demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/windowviewport.html)
 
-Here the datasource is defined as service.
+Here the datasource is defined as service ([read more](Datasource-as-service)).
