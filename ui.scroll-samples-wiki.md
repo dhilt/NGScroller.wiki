@@ -37,7 +37,7 @@ Try [Multiple lists demo](http://rawgit.com/Hill30/NGScroller/master/src/example
 
 ### Preserves the scroll position on refresh, finite dataset
 
-There may be some ways to provide a persistance of scroller position, here we sugest the one of them, which requires two things...
+There may be some ways to provide a persistance of scroller position, here we suggest the one of them, which requires two things...
 
 First, you need to pass _top-visible-scope_ attribute in your view:
 
