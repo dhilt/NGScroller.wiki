@@ -10,6 +10,31 @@ Try [Entire window scrollable demo](http://rawgit.com/Hill30/NGScroller/master/s
 
 Here the datasource is defined as service with infinite dataset emulation ([read more](Datasource-as-service)).
 
+### Viewport directive, infinite dataset
+
+Here we have a ui-scroll-viewport directive which provides the space where the items from the dataset are to be shown. 
+
+We may output our data as a list
+
+	<ul ui-scroll-viewport class="viewport">
+	  <li ui-scroll="item in datasource">{{$index}}: {{item}}</li>
+	</ul>
+
+try [li based scrollable lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/listScroller.html)
+
+or as a table
+
+    <table ui-scroll-viewport class="viewport">
+      <tr ui-scroll="item in datasource">
+        <td class="index">{{$index}}</td>
+        <td class="item">{{item}}</td>
+      </tr>
+    </table>
+
+try [td based scrollable lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/tableScroller.html)
+
+Here the datasource is defined as service with finite dataset emulation ([read more](Datasource-as-service)).
+
 ### Viewport directive, finite dataset
 
 Here we have a ui-scroll-viewport directive which provides the space where the items from the dataset are to be shown.
