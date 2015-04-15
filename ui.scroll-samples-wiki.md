@@ -8,7 +8,7 @@ Here is the pure ui-scroll directive, without ui-scroll-viewport. The entire win
 
 Try [Entire window scrollable demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/windowviewport.html).
 
-Here the datasource is defined as service ([read more](Datasource-as-service)).
+Here the datasource is defined as service with infinite dataset emulation ([read more](Datasource-as-service)).
 
 ### Viewport directive, finite dataset
 
@@ -20,4 +20,4 @@ Here we have a ui-scroll-viewport directive which provides the space where the i
 
 Try [Persistent scroll demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html).
 
-Here the datasource is defined as service ([read more](Datasource-as-service)).
+Here the datasource is defined as service with finite dataset emulation ([read more](Datasource-as-service)).
