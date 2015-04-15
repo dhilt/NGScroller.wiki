@@ -31,20 +31,33 @@ or you may output your data as a table try [td based scrollable lists demo](http
 
 Here the datasources are defined as services with infinite dataset emulation ([read more](Datasource-as-service)).
 
-### Viewport directive, finite dataset
-
-Here we have a ui-scroll-viewport directive which provides the space where the items from the dataset are to be shown.
-
-	<ul ui-scroll-viewport class="viewport">
-	  <li ui-scroll="item in datasource">{{$index}}: {{item}}</li>
-	</ul>
-
-Try [Persistent scroll demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html).
-
-Here the datasource is defined as service with finite dataset emulation ([read more](Datasource-as-service)).
-
 ### Coexistence of two scrollers with single datasource
 
 Try [Multiple lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/customviewport.html).
 
 Here the datasource is defined as service with infinite dataset emulation ([read more](Datasource-as-service)).
+
+### Preserves the scroll position on refresh, finite dataset exampe
+
+First, you need to pass top-visible-scope attribute in your view:
+
+	<ul ui-scroll-viewport class="viewport">
+	  <li ui-scroll="item in datasource" top-visible-scope="topVisible">{{$index}}: {{item}}</li>
+	</ul>
+
+and second, you need to introduce an offset and topVisible subscription in your model:
+
+	offset = parseInt($location.search().offset || '0');
+
+	$rootScope.$watch((function() {
+	  return $rootScope.topVisible;
+	}), function() {
+	  if ($rootScope.topVisible) {
+	    $location.search('offset', $rootScope.topVisible.$index + offset);
+	    return $location.replace();
+	  }
+	});
+
+Try [Persistent scroll demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html).
+
+Here the datasource is defined as service with finite dataset emulation ([read more](Datasource-as-service)).
