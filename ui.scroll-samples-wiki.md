@@ -1,6 +1,6 @@
 Welcome to the ui.scroll samples wiki!
 
-### Entire window scrollable
+### Entire window scrollable, infinite dataset
 
 Pure ui-scroll directive, without ui-scroll-viewport. The entire window is scrollable. 
 
@@ -9,3 +9,11 @@ Pure ui-scroll directive, without ui-scroll-viewport. The entire window is scrol
 Try [Entire window scrollable demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/windowviewport.html)
 
 Here the datasource is defined as service ([read more](Datasource-as-service)).
+
+### Viewport wrapping, finite dataset
+
+Here we have a ui-scroll-viewport directive.
+
+	<ul ui-scroll-viewport class="viewport">
+	  <li ui-scroll="item in datasource">{{$index}}: {{item}}</li>
+	</ul>
