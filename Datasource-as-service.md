@@ -1,4 +1,4 @@
-Coffee code of detasource service
+CoffeeScript code of detasource service
 
 	angular.module('application', ['ui.scroll', 'ui.scroll.jqlite'])
 	  .factory( 'datasource', [
@@ -16,7 +16,7 @@ Coffee code of detasource service
 	      {get}
 	  ])
 
-Javascript code of detasource service
+JavaScript code of detasource service
 
 	angular.module('application', ['ui.scroll', 'ui.scroll.jqlite'])
 	  .factory('datasource', [
