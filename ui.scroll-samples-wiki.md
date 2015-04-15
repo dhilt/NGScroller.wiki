@@ -6,6 +6,6 @@ Pure ui-scroll directive, without ui-scroll-viewport. The entire window is scrol
 
 `<div ui-scroll="item in datasource">*{{item}}*</div>`
 
-[Entire window scrollable demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/windowviewport.html)
+Try [Entire window scrollable demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/windowviewport.html)
 
 Here the datasource is defined as service ([read more](Datasource-as-service)).
