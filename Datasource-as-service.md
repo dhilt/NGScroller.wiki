@@ -39,4 +39,4 @@ JavaScript code of datasource service
 	    }
 	]);
 
-Note that the 100ms delay of $timeout is just for server response delay emulation! There must not be any $timeout in your code.
+_Note_ that the 100ms delay of $timeout is just for server response delay emulation! There must not be any $timeout in your code.
