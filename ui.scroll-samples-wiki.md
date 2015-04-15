@@ -4,9 +4,11 @@ Welcome to the ui.scroll samples wiki!
 
 Here is the pure ui-scroll directive, without ui-scroll-viewport. The entire window is scrollable. 
 
-`<div ui-scroll="item in datasource">*{{item}}*</div>`
+	<div ui-scroll="item in datasource">*{{item}}*</div>
 
-Also, these two simple att
+Also, there may be some additional attributes on ui-scroll directive, like this
+
+	<div ui-scroll="item in datasource" top-visible="topItem" is-loading="loading">*{{item}}*</div>
 
 Try [Entire window scrollable demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/windowviewport.html).
 
