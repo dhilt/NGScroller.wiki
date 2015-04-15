@@ -43,7 +43,7 @@ First, you need to pass top-visible-scope attribute in your view:
 	  <li ui-scroll="item in datasource" top-visible-scope="topVisible">{{$index}}: {{item}}</li>
 	</ul>
 
-and second, you need to introduce an offset and topVisible subscription in your model:
+Second, you need to introduce an offset and topVisible subscription in your logic layer:
 
 	offset = parseInt($location.search().offset || '0');
 
