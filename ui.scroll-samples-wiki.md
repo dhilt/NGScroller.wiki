@@ -21,3 +21,9 @@ Here we have a ui-scroll-viewport directive which provides the space where the i
 Try [Persistent scroll demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html).
 
 Here the datasource is defined as service with finite dataset emulation ([read more](Datasource-as-service)).
+
+### Coexistence of two scrollers with single datasource
+
+Try [Multiple lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/customviewport.html).
+
+Here the datasource is defined as service with infinite dataset emulation ([read more](Datasource-as-service)).
