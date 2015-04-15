@@ -29,7 +29,7 @@ or you may output your data as a table try [td based scrollable lists demo](http
       </tr>
     </table>
 
-Here the datasources are defined as services with finite dataset emulation ([read more](Datasource-as-service)).
+Here the datasources are defined as services with infinite dataset emulation ([read more](Datasource-as-service)).
 
 ### Viewport directive, finite dataset
 
