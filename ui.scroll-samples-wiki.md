@@ -18,6 +18,6 @@ Here we have a ui-scroll-viewport directive which provides the space where the i
 	  <li ui-scroll="item in datasource">{{$index}}: {{item}}</li>
 	</ul>
 
-Try [Persistant scroll demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html).
+Try [Persistent scroll demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html).
 
 Here the datasource is defined as service ([read more](Datasource-as-service)).
