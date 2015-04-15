@@ -35,7 +35,7 @@ Here the datasources are defined as services with infinite dataset emulation ([r
 
 Try [Multiple lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/customviewport.html).
 
-### Preserves the scroll position on refresh, finite dataset exampe
+### Preserves the scroll position on refresh, finite dataset
 
 First, you need to pass top-visible-scope attribute in your view:
 
