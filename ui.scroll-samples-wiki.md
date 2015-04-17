@@ -24,7 +24,7 @@ You may output your data as a list (try [li based scrollable lists demo](http://
 	  <li ui-scroll="item in datasource">{{$index}}: {{item}}</li>
 	</ul>
 
-or you may output your data as a table (try [td based scrollable lists demo])(http://rawgit.com/Hill30/NGScroller/master/src/examples/tableScroller.html)
+or you may output your data as a table (try [td based scrollable lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/tableScroller.html))
 
     <table ui-scroll-viewport class="viewport">
       <tr ui-scroll="item in datasource">
