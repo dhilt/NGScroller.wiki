@@ -72,7 +72,7 @@ So you need to declare this object on scope of your controller and define method
 
 Try [Scope datasource demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/scopeDatasource.html).
 
-For more details about datasource on scope, follow ([this](Datasource)).
+For more details about datasource on scope, follow [this page](Datasource).
 
 <br>
 
