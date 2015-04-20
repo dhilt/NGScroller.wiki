@@ -52,6 +52,8 @@ Here the datasources are defined as services with infinite dataset emulation ([r
 <a name="sample3"/>
 ### Coexistence of two scrollers with single datasource
 
+There may be two or more scrollers on single view wich are using the same datasource and wich are representing the same data in different ways.
+
 Try [Multiple lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/customviewport.html).
 
 <br>
