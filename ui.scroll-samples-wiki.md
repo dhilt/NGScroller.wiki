@@ -110,6 +110,14 @@ Here the datasource is defined as service with finite dataset emulation ([read m
 <a name="sample6"/>
 ### Cache over datasource
 
-Try [Cache over datasource](http://rawgit.com/Hill30/NGScroller/master/src/examples/cache.html).
+Due to some reasons it may be necessary to accelerate ui.scroll via server responses caching. Here we suggest one of the possible solutions. The additional complex filed on datasource is declaring:
+
+	datasource.cache = { ... }
+
+The main feature of this implementation is that the Facade pattern is used, and you don't need to worry about your original datasource, just initialize the cahe:
+
+	datasource.cache.initialize()
+
+Try [Cache over datasource](http://rawgit.com/Hill30/NGScroller/master/src/examples/cache.html) and please follow the source code, because it too big to put it here.
 
 <br>
