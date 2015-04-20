@@ -5,6 +5,7 @@ Welcome to the ui.scroll samples wiki!
 * [Coexistence of two scrollers with single datasource](#sample3) &#8658; [try](http://rawgit.com/Hill30/NGScroller/master/src/examples/customviewport.html)
 * [Datasource on scope, not as service](#sample4) &#8658; [try](http://rawgit.com/Hill30/NGScroller/master/src/examples/scopeDatasource.html)
 * [Preserves the scroll position on refresh, finite dataset](#sample5) &#8658; [try](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html)
+* [Cache over datasource](#sample6) &#8658; [try](http://rawgit.com/Hill30/NGScroller/master/src/examples/cache.html)
 
 <br>
 
@@ -103,5 +104,12 @@ Second, you need to introduce an _offset_ and _topVisible_ subscription in your 
 Try [Persistent scroll demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html).
 
 Here the datasource is defined as service with finite dataset emulation ([read more](Datasource)).
+
+<br>
+
+<a name="sample6"/>
+### Cache over datasource
+
+Try [Cache over datasource](http://rawgit.com/Hill30/NGScroller/master/src/examples/cache.html).
 
 <br>
