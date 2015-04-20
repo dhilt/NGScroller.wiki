@@ -1,13 +1,14 @@
 Welcome to the ui.scroll samples wiki!
 
-* Entire window scrollable, infinite dataset
-* Viewport directive, infinite dataset
-* Coexistence of two scrollers with single datasource
-* Datasource on scope, not as service
-* [Preserves the scroll position on refresh, finite dataset](#abcde)
+* [Entire window scrollable, infinite dataset](#sample1)
+* [Viewport directive, infinite dataset](#sample2)
+* [Coexistence of two scrollers with single datasource](#sample3)
+* [Datasource on scope, not as service](#sample4)
+* [Preserves the scroll position on refresh, finite dataset](#sample5)
 
 <br>
 
+<a name="sampe1"/>
 ### Entire window scrollable, infinite dataset
 
 Here is the pure ui-scroll directive, without ui-scroll-viewport. The entire window is scrollable. 
@@ -24,6 +25,7 @@ Here the datasource is defined as service with infinite dataset emulation ([read
 
 <br>
 
+<a name="sampe2"/>
 ### Viewport directive, infinite dataset
 
 Here we have a ui-scroll-viewport directive which provides the space where the items from the dataset are to be shown. 
@@ -47,12 +49,14 @@ Here the datasources are defined as services with infinite dataset emulation ([r
 
 <br>
 
+<a name="sampe3"/>
 ### Coexistence of two scrollers with single datasource
 
 Try [Multiple lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/customviewport.html).
 
 <br>
 
+<a name="sampe4"/>
 ### Datasource on scope, not as service
 
 As it follows from documentation, the directive will first look for a property with the given name (_datasource_) on its $scope.
@@ -68,7 +72,7 @@ Try [Scope datasource demo](http://rawgit.com/Hill30/NGScroller/master/src/examp
 
 <br>
 
-<a name="abcde">
+<a name="sampe5"/>
 ### Preserves the scroll position on refresh, finite dataset
 
 There may be some ways to provide a persistance of scroller position, here we suggest the one of them, which requires two things...
