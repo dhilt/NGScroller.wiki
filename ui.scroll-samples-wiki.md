@@ -1,5 +1,13 @@
 Welcome to the ui.scroll samples wiki!
 
+* Entire window scrollable, infinite dataset
+* Viewport directive, infinite dataset
+* Coexistence of two scrollers with single datasource
+* Datasource on scope, not as service
+* [Preserves the scroll position on refresh, finite dataset](#abcde)
+
+<br>
+
 ### Entire window scrollable, infinite dataset
 
 Here is the pure ui-scroll directive, without ui-scroll-viewport. The entire window is scrollable. 
@@ -13,6 +21,8 @@ Also, there may be some additional attributes on ui-scroll directive, like this
 Try [Entire window scrollable demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/windowviewport.html).
 
 Here the datasource is defined as service with infinite dataset emulation ([read more](Datasource-as-service)).
+
+<br>
 
 ### Viewport directive, infinite dataset
 
@@ -35,9 +45,13 @@ or you may output your data as a table (try [td based scrollable lists demo](htt
 
 Here the datasources are defined as services with infinite dataset emulation ([read more](Datasource-as-service)).
 
+<br>
+
 ### Coexistence of two scrollers with single datasource
 
 Try [Multiple lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/customviewport.html).
+
+<br>
 
 ### Datasource on scope, not as service
 
@@ -45,13 +59,16 @@ As it follows from documentation, the directive will first look for a property w
 
 	<li ui-scroll="item in datasource">{{$index}}: {{item}}</li>
 
-So you need to declare this object on scope of your controller and define method _set_ on it:
+So you need to declare this object on scope of your controller and define method _get_ on it:
 
 	$scope.datasource = {}
 	$scope.datasource.get = function...
 
 Try [Scope datasource demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/scopeDatasource.html).
 
+<br>
+
+<a name="abcde">
 ### Preserves the scroll position on refresh, finite dataset
 
 There may be some ways to provide a persistance of scroller position, here we suggest the one of them, which requires two things...
@@ -78,3 +95,5 @@ Second, you need to introduce an _offset_ and _topVisible_ subscription in your 
 Try [Persistent scroll demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html).
 
 Here the datasource is defined as service with finite dataset emulation ([read more](Datasource-as-service)).
+
+<br>
