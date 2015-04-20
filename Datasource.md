@@ -1,5 +1,7 @@
 Here the datasource as service implementation is demonstrated. The _get_ method provides a request to server for _count_ items from _index_ position. The _result_ is unlimited, so we have an infinite data set.
 
+### Datasource as service
+
 ##### CoffeeScript code of datasource service
 
 	angular.module('application', ['ui.scroll', 'ui.scroll.jqlite'])
@@ -59,5 +61,27 @@ Here the datasource as service implementation is demonstrated. The _get_ method 
 	        result.push "item #{i}"
 	      success(result)
 	  , 100
+
+### Datasource on scope
+
+##### CoffeeScript code of datasource on scope
+
+	angular.module('application', ['ui.scroll', 'ui.scroll.jqlite'])
+	  .controller('mainController',
+	    [ '$scope', '$timeout'
+	      ($scope, $timeout)->
+
+	        $scope.datasource = {}
+
+	        $scope.datasource.get = (index, count, success)->
+	          $timeout ->
+	            result = []
+	            for i in [index..index + count-1]
+	              result.push "item ##{i}"
+	            success(result)
+	          , 100
+
+	        $scope.datasource =  datasource
+	    ])
 
 _Note_ that the 100ms delay of $timeout is just for server response delay emulation! There must not be any $timeout in your code.
