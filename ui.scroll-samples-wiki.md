@@ -39,6 +39,19 @@ Here the datasources are defined as services with infinite dataset emulation ([r
 
 Try [Multiple lists demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/customviewport.html).
 
+### Datasource on scope, not as service
+
+As it follows from documentation, the directive will first look for a property with the given name (_datasource_) on its $scope.
+
+	<li ui-scroll="item in datasource">{{$index}}: {{item}}</li>
+
+So you need to declare this object on scope of your controller and define method _set_ on it:
+
+	$scope.datasource = {}
+	$scope.datasource.get = function...
+
+Try [Scope datasource demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/scopeDatasource.html).
+
 ### Preserves the scroll position on refresh, finite dataset
 
 There may be some ways to provide a persistance of scroller position, here we suggest the one of them, which requires two things...
