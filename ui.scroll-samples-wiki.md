@@ -21,7 +21,7 @@ Also, there may be some additional attributes on ui-scroll directive, like this
 
 Try [Entire window scrollable demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/windowviewport.html).
 
-Here the datasource is defined as service with infinite dataset emulation ([read more](Datasource-as-service)).
+Here the datasource is defined as service with infinite dataset emulation ([read more](Datasource)).
 
 <br>
 
@@ -45,7 +45,7 @@ or you may output your data as a table (try [td based scrollable lists demo](htt
       </tr>
     </table>
 
-Here the datasources are defined as services with infinite dataset emulation ([read more](Datasource-as-service)).
+Here the datasources are defined as services with infinite dataset emulation ([read more](Datasource)).
 
 <br>
 
@@ -71,6 +71,8 @@ So you need to declare this object on scope of your controller and define method
 	$scope.datasource.get = function...
 
 Try [Scope datasource demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/scopeDatasource.html).
+
+For more details about datasource on scope, follow ([this](Datasource)).
 
 <br>
 
@@ -100,6 +102,6 @@ Second, you need to introduce an _offset_ and _topVisible_ subscription in your 
 
 Try [Persistent scroll demo](http://rawgit.com/Hill30/NGScroller/master/src/examples/persistentScroll.html).
 
-Here the datasource is defined as service with finite dataset emulation ([read more](Datasource-as-service)).
+Here the datasource is defined as service with finite dataset emulation ([read more](Datasource)).
 
 <br>
