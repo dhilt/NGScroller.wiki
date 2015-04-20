@@ -1,4 +1,4 @@
-Here the datasource as service implementation is demonstrated. The _get_ method provides a request to server for _count_ items from _index_ position. The _result_ is unlimited, so we have an infinite data set. Note that the 100ms delay of $timeout is just for server response delay emulation! There must not be any $timeout in your code.
+Here the datasource as service implementation is demonstrated. The _get_ method provides a request to server for _count_ items from _index_ position. The _result_ is unlimited, so we have an infinite data set. Note that the _100ms_ delay of _$timeout_ is just for server response delay emulation! There must not be any _$timeout_ in your code.
 
 ### Datasource as service
 
