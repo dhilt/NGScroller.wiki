@@ -84,4 +84,24 @@ Here the datasource as service implementation is demonstrated. The _get_ method 
 	        $scope.datasource =  datasource
 	    ])
 
+##### JavaScript code of datasource on scope
+
+	angular.module('application', ['ui.scroll', 'ui.scroll.jqlite'])
+	  .controller('mainController',
+	    '$scope', '$timeout', 
+	    function($scope, $timeout) {
+
+	      $scope.datasource = {};
+	      $scope.datasource.get = function(index, count, success) {
+	        $timeout(function() {
+	          var result = [];
+	          for (var i = index; i <= index + count - 1; i++) {
+	            result.push("item #" + i);
+	          }
+	          success(result);
+	        }, 100);
+	      };
+	    }
+	]);
+
 _Note_ that the 100ms delay of $timeout is just for server response delay emulation! There must not be any $timeout in your code.
