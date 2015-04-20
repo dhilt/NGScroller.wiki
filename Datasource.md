@@ -1,4 +1,6 @@
-Here the datasource as service implementation is demonstrated. The _get_ method provides a request to server for _count_ items from _index_ position. The _result_ is unlimited, so we have an infinite data set. Note that the _100ms_ delay of $timeout is just for server response delay emulation! There must not be any $timeout in your code.
+Here the datasource as service and the datasource on scope implementations are demonstrated. The _get_ method provides a request to server for _count_ items from _index_ position. The _result_ is unlimited, so we have an infinite data set. Also, here is the finite dataset emulation implementation in the end of the document.
+
+Note that the _100ms_ delay of $timeout is just for server response delay emulation! There must not be any $timeout in your code.
 
 ### Datasource as service
 
@@ -96,10 +98,9 @@ Here the datasource as service implementation is demonstrated. The _get_ method 
 	    start = Math.max(min, index + offset)
 	    end = Math.min(index + offset + count - 1, max)
 
-	    if (start > end)
-	      success result
-	    else
+	    if (start <= end)
 	      for i in [start..end]
 	        result.push "item #{i}"
-	      success(result)
+
+	    success(result)
 	  , 100
