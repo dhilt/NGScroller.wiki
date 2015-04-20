@@ -110,11 +110,11 @@ Here the datasource is defined as service with finite dataset emulation ([read m
 <a name="sample6"/>
 ### Cache over datasource
 
-Due to some reasons it may be necessary to accelerate ui.scroll via server responses caching. Here we suggest one of the possible solutions. The additional complex filed on datasource is declaring:
+Due to some reasons it may be necessary to accelerate ui.scroll via server responses caching. Here we suggest one of the possible solutions. The additional complex object is to be declared on datasource:
 
 	datasource.cache = { ... }
 
-The main feature of this implementation is that the Facade pattern is used, and you don't need to worry about your original datasource, just initialize the cahe:
+The main feature of this implementation is that the Facade pattern is used, and you don't need to worry about your original datasource, just initialize the cache:
 
 	datasource.cache.initialize()
 
