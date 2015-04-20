@@ -1,7 +1,8 @@
-Here the datasource as service and the datasource on scope implementations are demonstrated. The _get_ method provides a request to server for _count_ items from _index_ position. The _result_ is unlimited, so we have an infinite data set. Also, here is the finite dataset emulation implementation in the end of the document.
+Here the [datasource as service](#asService) and the [datasource on scope](#onScope) implementations are demonstrated. The _get_ method provides a request to server for _count_ items from _index_ position. The _result_ is unlimited, so we have an infinite data set. Also, here is the [finite dataset emulation](#finiteDataset) implementation in the end of the document.
 
 Note that the _100ms_ delay of $timeout is just for server response delay emulation! There must not be any $timeout in your code.
 
+<a name="asService"/>
 ### Datasource as service
 
 ##### CoffeeScript code of datasource service
@@ -45,6 +46,7 @@ Note that the _100ms_ delay of $timeout is just for server response delay emulat
 	    }
 	]);
 
+<a name="onScope"/>
 ### Datasource on scope
 
 ##### CoffeeScript code of datasource on scope
@@ -87,6 +89,7 @@ Note that the _100ms_ delay of $timeout is just for server response delay emulat
 	    }
 	]);
 
+<a name="finiteDataset"/>
 ### Emulation of finite dataset example (CoffeeScript)
 
 	min = -40
